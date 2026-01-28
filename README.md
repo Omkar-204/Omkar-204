@@ -21,12 +21,7 @@ Hi there 👋
 
 ⚡ Fun fact I spend more time in the terminal than I do in the GUI.
 
-## TryHackMe 
-<div align="left">
 
-[![TryHackMe Badge](https://tryhackme-badges.s3.amazonaws.com/Omkar..png)](https://tryhackme.com/p/Omkar.)
-
-</div>
 
 
 
